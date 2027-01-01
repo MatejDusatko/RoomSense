@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RoomSense</title><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body><main><header><strong>◈ RoomSense</strong><span id="mode">Waiting for sensor</span></header>
+<section class="hero"><p>ROOM ENVIRONMENT</p><h1>Room overview</h1><p id="updated">Connect the sensor or explore sample data.</p></section>
+<section class="metrics" id="metrics"></section>
+<section class="panel"><div class="head"><div><p class="eyebrow">RECENT READINGS</p><h2>CO₂ trend</h2></div><button id="sample">Sample data</button></div>
+<canvas id="chart" width="900" height="250" aria-label="Recent carbon dioxide readings"></canvas>
+<p id="note">Measurements appear after the sensor sends data.</p></section>
+<section class="panel"><h2>Reading guide</h2><p>CO₂ values are measured in parts per million. Compare changes over time and check the sensor placement when readings look unusual. Temperature, humidity and light depend on the room and sensor position.</p></section>
+</main></body></html>
